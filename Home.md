@@ -18,3 +18,8 @@ The output should be - All the systems from different networks should be able to
 ![2](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/128ae384-2ee5-43ba-9b6c-a628008c5c34)
 
 
+
+![3](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/e5e1a0f8-99ab-40be-bdc5-679251434ace)
+
+
+
