@@ -34,6 +34,20 @@ Turn off the router then drag and drop the HWIC-2T. HWIC-2T is a Cisco 2-Port Se
 
 
 
+![6](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/df97c4d8-431b-4d63-ad59-25a7866e8ebf)
+
+
+
+1.Enter the Network address , Mask and next hop for the desired network so that the packet reaches the other network correctly
+
+2.Then turn on the port status for gigabitethernet 0/0 and serial 0/3/0
+
+3.Providing the correct network address , mask and next hop is essential so that all the systems from different networks be able to communicate with each other.
+
+4.Serial DTE is used for connecting routers and it is mandatory to enable the port settings for the proper functionality of the router
+
+
+
 
 
 
