@@ -1,9 +1,13 @@
 Create a network with:
 
 1.4 Routers
+
 2.4 switches
+
 3.Minimum of 4 PCs. (1 per network)
+
 4.Configure Static routing
+
 
 The output should be - All the systems from different networks should be able to communicate with each other.
 
