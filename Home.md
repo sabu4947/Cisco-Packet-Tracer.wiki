@@ -30,6 +30,9 @@ The output should be - All the systems from different networks should be able to
 ![5](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/aabe8c07-8c43-4f0d-af81-d54c56908a85)
 
 
+Turn off the router then drag and drop the HWIC-2T. HWIC-2T is a Cisco 2-Port Serial High-Speed WAN Interface Card, providing 2 serial ports.
+
+
 
 
 
