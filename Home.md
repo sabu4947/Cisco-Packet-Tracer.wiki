@@ -23,3 +23,8 @@ The output should be - All the systems from different networks should be able to
 
 
 
+![4](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/e8607fa5-b6ac-429e-8105-d37b49ffc912)
+
+
+
+
