@@ -14,3 +14,7 @@ The output should be - All the systems from different networks should be able to
 
 ![1](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/79ed3d09-ead7-440c-912d-75d1a89ea668)
 
+
+![2](https://github.com/sabu4947/Cisco-Packet-Tracer/assets/54542719/128ae384-2ee5-43ba-9b6c-a628008c5c34)
+
+
